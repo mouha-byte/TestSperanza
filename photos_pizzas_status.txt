@@ -1,0 +1,184 @@
+===============================================================================
+                      STATUT DES PHOTOS DES PIZZAS
+                        Mis à jour le 9 février 2026
+===============================================================================
+
+LÉGENDE:
+✅ = Photo existe dans le dossier images/
+❌ = Photo MANQUANTE
+🆕 = NOUVELLE PIZZA ajoutée
+
+===============================================================================
+
+==================== PIZZAS BASE TOMATE ====================
+
+1. Margherita Pizza
+   Image: images/1.jpg
+   Statut: ✅
+
+2. Bambino Pizza
+   Image: images/2.jpg
+   Statut: ✅
+
+3. Calzone Pizza
+   Image: images/3.jpg
+   Statut: ✅
+
+4. Napolitaine Pizza
+   Image: images/5.jpg
+   Statut: ✅
+
+5. Regina Pizza
+   Image: images/pizza napolitaine.jpg
+   Statut: ✅
+
+6. 4 Fromages Pizza
+   Image: images/6.jpg
+   Statut: ✅
+
+7. Campion Pizza
+   Image: images/campion pizza.jpg
+   Statut: ✅
+
+8. 4 Saisons Pizza
+   Image: images/8.jpg
+   Statut: ✅
+
+9. Fruits de Mer Pizza 🆕
+   Image: images/fruits de mer pizza.jpg
+   Statut: ❌ PHOTO MANQUANTE
+
+10. Vegetarienne Pizza
+    Image: images/9.jpg
+    Statut: ✅
+
+11. Orientale Pizza
+    Image: images/10.jpg
+    Statut: ✅
+
+12. Speranza Pizza
+    Image: images/speranza pizza.jpg
+    Statut: ✅
+
+13. Mexicaine Pizza
+    Image: images/mexicaine pizza.jpg
+    Statut: ✅
+
+14. Texas Pizza
+    Image: images/texas pizza.jpg
+    Statut: ✅
+
+15. Neptune Pizza
+    Image: images/pizza neptune.webp
+    Statut: ✅
+
+16. Kebazza Pizza
+    Image: images/kebazza pizza.jpg
+    Statut: ✅
+
+17. Chicken Pizza
+    Image: images/chiken pizza.jpg
+    Statut: ✅
+
+18. Caramello Pizza
+    Image: images/caramello pizza.jpg
+    Statut: ✅
+
+19. 3 Jambons Pizza
+    Image: images/3 jmbon pizza.jpg
+    Statut: ✅
+
+
+==================== PIZZAS BASE CRÈME ====================
+
+20. Tartiflette Pizza
+    Image: images/12.jpg
+    Statut: ✅
+
+21. Chèvre Miel Pizza
+    Image: images/13.jpg
+    Statut: ✅
+
+22. Raclette Pizza
+    Image: images/14.jpg
+    Statut: ✅
+
+23. Campagnarde Pizza
+    Image: images/15.jpg
+    Statut: ✅
+
+24. CHTI Pizza
+    Image: images/chti pizza.jpg
+    Statut: ✅
+
+25. FERMIÈRE Pizza
+    Image: images/pizza_fermiere.png
+    Statut: ✅
+
+26. NORVÉGIENNE Pizza
+    Image: images/NORVÉGIENNE Pizza.jpg
+    Statut: ✅
+
+27. MILANO Pizza
+    Image: images/milano pizza.jpg
+    Statut: ✅
+
+28. HAWAÏENNE Pizza
+    Image: images/hawai pizza.jpg
+    Statut: ✅
+
+29. PIZZA CHEDDAR 🆕
+    Image: images/pizza cheddar.jpg
+    Statut: ❌ PHOTO MANQUANTE
+
+
+==================== PIZZAS BASE SPÉCIALE ====================
+
+30. Roulette Al Tartufo Pizza (ancien nom: Poulet Al Tartufo)
+    Image: images/16.jpg
+    Statut: ✅
+
+31. Barbecue Pizza
+    Image: images/18.jpg
+    Statut: ✅
+
+32. AL TARTUFFO VIANDE Pizza
+    Image: images/AL TARTUFFO VIANDE Pizza.jpg
+    Statut: ✅
+
+33. TACOZZA Pizza 🆕
+    Image: images/tacozza pizza.jpg
+    Statut: ❌ PHOTO MANQUANTE
+
+
+===============================================================================
+                              RÉSUMÉ
+===============================================================================
+
+Total de pizzas: 33 pizzas
+Photos existantes: 30 ✅
+Photos manquantes: 3 ❌
+
+NOUVELLES PIZZAS AJOUTÉES: 3
+  1. Fruits de Mer Pizza (Base Tomate) - 9€ | 15€ | 19€
+  2. PIZZA CHEDDAR (Base Crème) - 9.5€ | 15.5€ | 19.5€
+  3. TACOZZA Pizza (Base Spéciale) - 10€ | 16€ | 20€
+
+PHOTOS À AJOUTER DANS LE DOSSIER images/:
+  ❌ fruits de mer pizza.jpg
+  ❌ pizza cheddar.jpg
+  ❌ tacozza pizza.jpg
+
+MODIFICATION DE NOM:
+  ⚠️ "Poulet Al Tartufo Pizza" → "Roulette Al Tartufo Pizza"
+
+===============================================================================
+                              NOTES
+===============================================================================
+
+- Toutes les pizzas du fichier all_products.txt ont été ajoutées
+- Les prix ont été mis à jour selon all_products.txt
+- 3 nouvelles photos sont nécessaires pour les nouvelles pizzas
+- Vérifier aussi le fichier photos_manquantes.txt pour d'autres produits
+
+===============================================================================

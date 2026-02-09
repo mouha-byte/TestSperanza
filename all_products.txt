@@ -1,0 +1,472 @@
+===============================================================================
+                    EXTRACTION COMPLÈTE DU MENU RESTAURANT
+===============================================================================
+
+================== BOX TENDERS, WINGS, MIX ==================
+
+BOX 1 - 1KG AVANT CUISSON
+  - Seul: 19€
+  - Menu: 23€
+
+BOX 2 - 2KG AVANT CUISSON
+  - Seul: 29€
+  - Menu: 33€
+
+
+================== TEX MEX ==================
+
+NUGGETS X6
+  - Seul: 6€
+  - Menu: 8€
+
+MOZZA STICKS X6 (Mozzarella Sticks)
+  - Seul: 6€
+  - Menu: 8€
+
+CALAMARS X6
+  - Seul: 6€
+  - Menu: 8€
+
+ONION RINGS X6
+  - Seul: 6€
+  - Menu: 8€
+
+BOUCHÉES CAMEMBERT X6
+  - Seul: 6€
+  - Menu: 8€
+
+TENDERS X6
+  - Seul: 8€
+  - Menu: 10€
+
+CHICKEN WINGS X6
+  - Seul: 8€
+  - Menu: 10€
+
+JALAPEÑOS X6
+  - Seul: 8€
+  - Menu: 10€
+
+
+================== MENU PÂTES - 9€ ==================
+
+CARBONARA
+  Ingrédients: Crème Fraîche, Lardons, Œuf, Parmesan
+  Prix: 9€
+
+SAUMON
+  Ingrédients: Crème Fraîche, Saumon, Parmesan
+  Prix: 9€
+
+BOLOGNAISE
+  Ingrédients: Sauce Tomate, Viande Hachée, Parmesan
+  Prix: 9€
+
+FRUITS DE MER
+  Ingrédients: Sauce Tomate, Fruits de mer, Parmesan
+  Prix: 9€
+
+AL TARTUFFO
+  Ingrédients: Crème Fraîche, Crème de Truffe, Poulet, Champignon, Parmesan
+  Prix: 9€
+
+
+================== MENU PANINI ==================
+
+Formules:
+  - SEUL: 5€
+  - PANINI + BOISSON: 6€
+
+Variétés disponibles:
+  - Thon
+  - Poulet
+  - Viande Hachée
+  - Jambon
+  - Saumon
+  - 4 Fromages
+
+
+================== NOS FRITES ==================
+
+FRITES NATURE
+  - Petite: 2.5€
+  - Moyenne: 3.5€
+  - Grande: 4.5€
+
+FRITES CHEDDAR
+  Description: Frites nappées de cheddar
+  Prix: 4.5€
+
+FRITES FROMAGÈRE
+  Description: Frites nappées de sauce fromagère
+  Prix: 4.5€
+
+FRITES CRISPY
+  Description: Frites nappées de cheddar + oignons frits
+  Prix: 5.5€
+
+FRITES BACON
+  Description: Frites nappées de cheddar + bacon
+  Prix: 6€
+
+
+================== MENU SALADES ==================
+
+CÉSAR
+  Ingrédients: Salade, Poulet, Tomate, Olives, Buffalo
+  Prix: 7€
+
+CHÈVRE CHAUD
+  Ingrédients: Salade, Lardons Grillés, Chèvre Chaud Sur Toast, Miel, Tomate
+  Prix: 7€
+
+FRAÎCHEUR
+  Ingrédients: Salade, Saumon, Thon, Tomate, Buffalo, Olives
+  Prix: 8€
+
+
+================== NOS PIZZAS - BASE TOMATE ==================
+
+Format des prix: JUNIOR | SENIOR | MEGA
+
+MARGHERITA
+  Ingrédients: Tomate, Mozzarella
+  Prix: 8€ | 12.5€ | 15.5€
+
+BAMBINO
+  Ingrédients: Mozzarella, Jambon, Œuf
+  Prix: 8.5€ | 14.5€ | 18.5€
+
+CALZONE
+  Ingrédients: Mozzarella, Viande Hachée ou Jambon, Œuf
+  Prix: (voir grille générale)
+
+NAPOLITAINE
+  Ingrédients: Mozzarella, Anchois, Câpres, Olives
+  Prix: (voir grille générale)
+
+REGINA
+  Ingrédients: Mozzarella, Jambon, Champignons
+  Prix: (voir grille générale)
+
+4 FROMAGES
+  Ingrédients: Mozzarella, Gorgonzola, Chèvre, Brie
+  Prix: (voir grille générale)
+
+CAMPION
+  Ingrédients: Mozzarella, Viande Hachée, Champignons
+  Prix: 9€ | 15€ | 19€
+
+FRUITS DE MER
+  Ingrédients: Mozzarella, Fruits de Mer, Ail
+  Prix: (voir grille générale)
+
+4 SAISONS
+  Ingrédients: Mozzarella, Jambon, Champignons, Poivrons, Oignons, Olives, Tomate
+  Prix: (voir grille générale)
+
+VÉGÉTARIENNE
+  Ingrédients: Mozzarella, Champignons, Poivrons, Oignons, Tomate
+  Prix: (voir grille générale)
+
+ORIENTALE
+  Ingrédients: Mozzarella, Merguez, Poivrons, Oignons, Œuf
+  Prix: (voir grille générale)
+
+MEXICAINE
+  Ingrédients: Mozzarella, Viande Hachée, Merguez, Oignons, Tomate
+  Prix: (voir grille générale)
+
+TEXAS
+  Ingrédients: Mozzarella, Viande Hachée, Chorizo, Oignons
+  Prix: (voir grille générale)
+
+NEPTUNE
+  Ingrédients: Mozzarella, Thon, Poivrons, Olives, Œuf
+  Prix: (voir grille générale)
+
+KEBAZZA
+  Ingrédients: Mozzarella, Viande de Kebab, Oignons, Sauce Blanche
+  Prix: (voir grille générale)
+
+CHICKEN
+  Ingrédients: Mozzarella, Poulet, Pommes de Terre, Champignons, Poivrons, Oignons
+  Prix: (voir grille générale)
+
+CARAMELLO
+  Ingrédients: Mozzarella, Saumon, Champignons, Poivrons, Tomates
+  Prix: (voir grille générale)
+
+3 JAMBONS
+  Ingrédients: Mozzarella, Jambon, Lardons, Chorizo
+  Prix: (voir grille générale)
+
+SPERANZA
+  Ingrédients: Mozzarella, Viande Hachée, Merguez, Poulet
+  Prix: (voir grille générale)
+
+
+================== NOS PIZZAS - BASE CRÈME ==================
+
+Format des prix: JUNIOR | SENIOR | MEGA
+Prix standard: 9.5€ | 15.5€ | 19.5€
+
+TARTIFLETTE
+  Ingrédients: Mozzarella, Lardons, Reblochon, Pommes de Terre, Oignons
+
+CHÈVRE MIEL
+  Ingrédients: Mozzarella, Chèvre, Miel
+
+CHTI
+  Ingrédients: Mozzarella, Jambon, Maroilles
+
+RACLETTE
+  Ingrédients: Mozzarella, Poulet, Raclette, Pommes de Terre, Oignons
+
+FERMIÈRE
+  Ingrédients: Mozzarella, Viande Hachée, Chèvre, Oignons, Olives
+
+CAMPAGNARDE
+  Ingrédients: Mozzarella, Poulet, Gorgonzola, Pommes de Terre, Oignons
+
+NORVÉGIENNE
+  Ingrédients: Mozzarella, Saumon Fumée, Champignons
+
+MILANO
+  Ingrédients: Mozzarella, Jambon, Pommes de Terre, Oignons
+
+PIZZA CHEDDAR
+  Ingrédients: Mozzarella, Viande Hachée, Cheddar
+
+
+================== NOS PIZZAS - BASE SPÉCIALE ==================
+
+Format des prix: JUNIOR | SENIOR | MEGA
+Prix standard: 10€ | 16€ | 20€
+
+ROULETTE AL TARTUFO
+  Ingrédients: Mozzarella, Crème Truffe, Poulet, Pommes de Terre, Champignons, Oignons
+
+AL TARTUFO VIANDE
+  Ingrédients: Mozzarella, Crème Truffe, Viande Hachée, Champignons, Oignons
+
+TACOZZA
+  Ingrédients: Mozzarella, Cordon Bleu, Tenders, Sauce Fromagère, Frites
+
+BARBECUE
+  Ingrédients: Mozzarella, Merguez, Poulet, Sauce Barbecue
+
+
+================== MENUS PIZZAS ==================
+
+Menu Junior
+  Contenu: 3 Pizzas Junior au Choix, 1 Maxi Boisson
+  Prix: 25€
+
+Menu Duo
+  Contenu: 2 Pizzas Senior et, Choix, 2 Desserts, SEUL 6.5€ MENU 8€
+  Prix: 30€
+
+Menu Méga
+  Contenu: 2 Pizzas Maxi au Choix, 1 Maxi Boisson
+  Prix: 33€
+
+
+================== NOS BURGERS - CLASSIQUES ==================
+
+CHEESE BURGER
+  Ingrédients: Steak 90g, Cheddar
+  Prix: Seul 6.5€ | Menu 8€
+
+FISH BURGER
+  Ingrédients: Poisson, Cheddar
+  Prix: Seul 6.5€ | Menu 8€
+
+CHICKEN BURGER
+  Ingrédients: Chicken, Galette, Cheddar
+  Prix: Seul 6.5€ | Menu 8€
+
+
+================== NOS BURGERS - XXL ==================
+
+BIG BACON
+  Ingrédients: 2 Steak 180g, Double Cheddar, Bacon
+  Prix: Seul 9€ | Menu 10.5€
+
+LE KING
+  Ingrédients: Steak 180g, Cheddar, Œuf
+  Prix: Seul 9€ | Menu 10.5€
+
+OSTRI BURGER
+  Ingrédients: 2 Steaks 180g, Bacon, 2 Cheddar, Œuf
+  Prix: Seul 10€ | Menu 11.5€
+
+
+================== NOS BURGERS - SPECIAUX ==================
+
+BACON BURGER
+  Ingrédients: Steak 90g, Bacon, Cheddar, Œuf
+  Prix: Seul 7.5€ | Menu 9€
+
+CHTI BURGER
+  Ingrédients: 2 Steaks 90g, Maroilles, Cheddar
+  Prix: Seul 7.5€ | Menu 9€
+
+BIGGY BURGER
+  Ingrédients: 2 Steak 90g, Cheddar
+  Prix: Seul 7.5€ | Menu 9€
+
+SPERANZA BURGER
+  Ingrédients: Steak 90g, Chicken, Galette Pommes de Terre
+  Prix: Seul 7.5€ | Menu 9€
+
+BURGER RACLETTE
+  Ingrédients: Steak 90g, Raclette, Galette Pommes de Terre
+  Prix: Seul 7.5€ | Menu 9€
+
+SPICY BURGER
+  Ingrédients: Steak 90g, Chorizo, Cheddar, Poivrons
+  Prix: Seul 7.5€ | Menu 9€
+
+BURGER TENDERS
+  Ingrédients: Tenders, Cheddar
+  Prix: Seul 7.5€ | Menu 9€
+
+ACCOMPAGNEMENTS BURGERS:
+  - Salade, Tomate + Sauce au Choix
+
+
+================== SANDWICHS ==================
+
+Pain Maison ou Galette Tortilla
+Prix: SEUL 7.5€ | MENU 9€
+
+RADICAL
+  Ingrédients: 2 Steak 45g, Cordon bleu, Cheddar
+
+FRICADELLE
+  Ingrédients: Saucisse Fricadelle, Cheddar
+
+MEXICANOS
+  Ingrédients: Viande Mexicanos, Cheddar
+
+MIXTE
+  Ingrédients: Poulet, Kebab, Cheddar
+
+CHICKEN TIKKA
+  Ingrédients: Chicken Tikka, Cheddar
+
+KEBAB
+  Ingrédients: Viande Kebab
+
+AMÉRICAIN
+  Ingrédients: 2 Steak 45g + Œuf + Cheddar
+
+
+================== ASSIETTES - 12€ ==================
+
+KEBAB ou STEAK ou TENDER ou CHICKEN
+Accompagné de: Crudités + Frites + Boisson
+Prix: 12€
+
+
+================== TACOS ==================
+
+Prix: Menu + 2€
+
+1 Viande
+  Prix: 8€
+
+2 Viandes
+  Prix: 9.5€
+
+3 Viandes
+  Prix: 11€
+
+Accompagné de: sauce fromagère maison + FRITES
+
+Viandes au choix:
+  - Kebab
+  - Merguez
+  - Steak
+  - Cordon Bleu
+  - Nuggets
+  - Tenders
+  - Poulet
+  - Fricadelle
+  - Mexicanos
+
+Sauces disponibles:
+  - Mayonnaise
+  - Ketchup
+  - Algérienne
+  - Blanche
+  - Samouraï
+  - Biggy
+  - Hannibal
+  - Curry
+  - Harissa
+  - Andalouse
+  - Américaine/douce
+  - Barbecue
+
+Suppléments: 1€
+  - Bacon
+  - Merguez
+  - Chèvre
+  - Gorgonzola
+  - Bacon
+  - Œuf
+  - Crudités
+  - Lardons
+
+
+
+================== TACO BOWLS ==================
+
+1 Viande
+  Prix: 8€
+
+2 Viandes
+  Prix: 9.5€
+
+3 Viandes
+  Prix: 11€
+
+Suppléments: 1€
+  - Bacon
+  - Merguez
+  - Chèvre
+  - Gorgonzola
+  - Bacon
+  - Œuf
+  - Crudités
+  - Lardons
+
+ 
+
+
+================== NOS CROUSTY ==================
+
+CROUSTY
+  Composition: Riz, sauce Thaï maison, oignons frits, persil, Tenders
+  Prix: 
+    - Seul: 9€
+    - Menu: 10€
+    - Formule: 12€
+
+Suppléments additionnels:
+  - Sauce thaï: 0.5€
+  - Poulet: 2€
+  - Riz: 1€
+  - Barquette Riz: 4€
+
+
+===============================================================================
+                              FIN DE L'EXTRACTION
+===============================================================================
+
+Notes:
+- Tous les menus burgers incluent généralement frites et boisson
+- Les accompagnements standards incluent: Salade, Tomate, Sauce au choix
+

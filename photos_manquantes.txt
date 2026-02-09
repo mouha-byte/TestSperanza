@@ -1,0 +1,52 @@
+===============================================================================
+                    LISTE DES PHOTOS MANQUANTES POUR LE MENU
+===============================================================================
+
+FRITES SPÉCIALES:
+  - images/frites_cheddar.jpg
+  - images/frites_fromagere.jpg
+  - images/frites_crispy.jpg
+  - images/frites_bacon.jpg
+
+PIZZAS BASE TOMATE:
+  - images/pizza_margherita.jpg
+  - images/pizza_bambino.jpg
+  - images/pizza_campion.jpg
+  - images/pizza_regina.jpg
+  - images/pizza_4fromages.jpg
+  - images/pizza_orientale.jpg
+  - images/pizza_chicken.jpg
+  - images/pizza_speranza.jpg
+
+PIZZAS BASE CRÈME:
+  - images/pizza_tartiflette.jpg
+  - images/pizza_chevre_miel.jpg
+  - images/pizza_raclette.jpg
+  - images/pizza_norvegienne.jpg
+
+PIZZAS BASE SPÉCIALE:
+  - images/pizza_tartufo.jpg
+  - images/pizza_tacozza.jpg
+  - images/pizza_barbecue.jpg
+
+ASSIETTES:
+  - images/assiette_kebab.jpg
+  - images/assiette_steak.jpg
+  - images/assiette_tender.jpg
+  - images/assiette_chicken.jpg
+
+CROUSTY:
+  - images/crousty.jpg
+  - images/crousty_menu.jpg
+  - images/crousty_formule.jpg
+  - images/riz.jpg
+
+===============================================================================
+TOTAL: 31 photos manquantes
+===============================================================================
+
+NOTES:
+- Toutes les images doivent être au format .jpg
+- Résolution recommandée: 800x600 pixels minimum
+- Format portrait ou carré de préférence pour une meilleure présentation
+- Assurer une bonne qualité d'image pour représenter fidèlement les produits

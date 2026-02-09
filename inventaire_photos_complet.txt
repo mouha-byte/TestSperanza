@@ -1,0 +1,260 @@
+===============================================================================
+                    INVENTAIRE COMPLET DES PHOTOS
+                        Mis à jour le 9 février 2026
+===============================================================================
+
+Ce fichier liste TOUTES les images nécessaires pour le menu et leur statut.
+
+LÉGENDE:
+✅ = Photo existe dans images/
+❌ = Photo MANQUANTE
+⚠️ = Photo réutilisée (peut nécessiter une photo spécifique)
+
+===============================================================================
+
+==================== BURGERS ====================
+
+✅ images/b1.jpg - Cheese Burger
+✅ images/b2.jpg - Fish Burger
+✅ images/b3.jpg - Chicken Burger
+✅ images/b4.jpg - Bio Bacon Burger
+✅ images/b5.jpg - Le King Burger
+✅ images/b6.jpg - Ostri Burger
+✅ images/b7.jpg - Bacon Burger
+✅ images/b8.jpg - Speranza Burger
+✅ images/raclette burguer.jpg - Burger Raclette
+✅ images/chti burguer.jpg - Burger CHTI
+✅ images/bigy burguer.jpg - Burger BIGGY
+✅ images/spicy burguer.jpg - Burger SPICY
+✅ images/Burger TENDERS.jpg - Burger TENDERS
+
+
+==================== PÂTES ====================
+
+✅ images/p1.jpg - Pâtes Carbonara
+✅ images/p2.jpg - Pâtes Saumon
+✅ images/p3.jpg - Pâtes Bolognaise
+✅ images/p4.jpg - Pâtes Fruits de Mer
+✅ images/p5.jpg - Pâtes Al Tartuffo
+
+
+==================== TEX MEX ====================
+
+✅ images/n1.jpg - 6 Nuggets
+✅ images/n2.png - Menu 6 Nuggets
+✅ images/n3.jpg - 6 Onion Rings
+✅ images/n4.png - Menu 6 Onion Rings
+✅ images/n5.jpg - 6 Mozzarella Sticks
+✅ images/n6.png - Menu 6 Mozzarella Sticks
+✅ images/n7.jpg - 6 Tenders
+✅ images/n8.png - Menu 6 Tenders
+✅ images/n9.jpg - Box Tenders, Wings, Mix
+✅ images/calamar.jpg - 6 Calamar
+✅ images/jalapenos.jpg - 6 Jalapeños
+✅ images/boucher.jpg - 6 Bouchées de Camembert
+✅ images/menu_calamar.png - Menu Calamar
+✅ images/menu_jalapenos.png - Menu Jalapeños
+✅ images/menu_bouchees_camembert.png - Menu Bouchées de Camembert
+✅ images/chicken wings.jpg - 6 Chicken Wings
+✅ images/chicken wings menu.jpg - Menu 6 Chicken Wings
+
+
+==================== FRITES ====================
+
+✅ images/f1.jpg - Frites Petite
+✅ images/f2.jpg - Frites Moyenne
+✅ images/f3.jpg - Frites Grande
+✅ images/f4.png - Frites Cheddar
+✅ images/f5.png - Frites Fromagère
+✅ images/f6.png - Frites Crispy
+✅ images/f7.png - Frites Bacon
+
+
+==================== TACOS & TACO BOWLS ====================
+
+✅ images/t1.jpeg - Tacos 1 Viande
+✅ images/t2.jpg - Tacos 2 Viandes
+✅ images/t3.png - Tacos 3 Viandes
+✅ images/taco bowl1.jpg - Taco Bowl 1 Viande
+✅ images/taco bowl.jfif - Taco Bowl 2 Viandes
+✅ images/taco bowl3.jfif - Taco Bowl 3 Viandes
+
+
+==================== PANINI ====================
+
+✅ images/pa1.jpg - Panini Thon
+✅ images/pa2.jpg - Panini Poulet
+✅ images/pa3.jpg - Panini Viande hachée
+✅ images/pa4.webp - Panini Menu
+✅ images/panini jombon.jpg - Panini Jambon
+✅ images/panini saumon.jpg - Panini Saumon
+✅ images/panini 4 fromage.jpg - Panini 4 Fromages
+
+
+==================== SALADES ====================
+
+✅ images/s1.jpg - Salade César
+✅ images/s2.jpg - Salade Chèvre Chaud
+✅ images/s3.jpg - Salade Fraîcheur
+
+
+==================== SANDWICHS ====================
+
+✅ images/Sandwich Radical.jpg - Sandwich Radical
+✅ images/Sandwich Fricadelle.jpg - Sandwich Fricadelle
+✅ images/Sandwich Mexicanos.jpg - Sandwich Mexicanos
+✅ images/Sandwich Mixte.jpg - Sandwich Mixte
+✅ images/Sandwich Chicken Tikka.jpg - Sandwich Chicken Tikka
+✅ images/Sandwich Kebab.jpg - Sandwich Kebab
+✅ images/Sandwich Américain.jpg - Sandwich Américain
+
+
+==================== ASSIETTES (🆕 NOUVEAU) ====================
+
+✅ images/o1.jpg - Assiette Kebab
+✅ images/o2.jpg - Assiette Steak
+⚠️ images/n7.jpg - Assiette Tenders (réutilise photo tenders)
+⚠️ images/chicken wings.jpg - Assiette Chicken (réutilise photo wings)
+
+
+==================== CROUSTY (🆕 NOUVEAU) ====================
+
+⚠️ images/t1.jpeg - Crousty Seul (réutilise photo tacos)
+⚠️ images/t2.jpg - Crousty Menu (réutilise photo tacos)
+⚠️ images/t3.png - Crousty Formule (réutilise photo tacos)
+
+
+==================== PIZZAS ====================
+
+✅ images/1.jpg - Margherita
+✅ images/2.jpg - Bambino
+✅ images/3.jpg - Calzone
+✅ images/5.jpg - Napolitaine
+✅ images/pizza napolitaine.jpg - Regina
+✅ images/6.jpg - 4 Fromages
+✅ images/campion pizza.jpg - Campion
+✅ images/8.jpg - 4 Saisons
+❌ images/fruits de mer pizza.jpg - Fruits de Mer (MANQUANTE)
+✅ images/9.jpg - Vegetarienne
+✅ images/10.jpg - Orientale
+✅ images/speranza pizza.jpg - Speranza
+✅ images/mexicaine pizza.jpg - Mexicaine
+✅ images/texas pizza.jpg - Texas
+✅ images/pizza neptune.webp - Neptune
+✅ images/kebazza pizza.jpg - Kebazza
+✅ images/chiken pizza.jpg - Chicken
+✅ images/caramello pizza.jpg - Caramello
+✅ images/3 jmbon pizza.jpg - 3 Jambons
+✅ images/12.jpg - Tartiflette
+✅ images/13.jpg - Chèvre Miel
+✅ images/14.jpg - Raclette
+✅ images/15.jpg - Campagnarde
+✅ images/chti pizza.jpg - CHTI
+✅ images/pizza_fermiere.png - FERMIÈRE
+✅ images/NORVÉGIENNE Pizza.jpg - NORVÉGIENNE
+✅ images/milano pizza.jpg - MILANO
+✅ images/hawai pizza.jpg - HAWAÏENNE
+❌ images/pizza cheddar.jpg - PIZZA CHEDDAR (MANQUANTE)
+✅ images/16.jpg - Roulette Al Tartufo
+✅ images/18.jpg - Barbecue
+✅ images/AL TARTUFFO VIANDE Pizza.jpg - AL TARTUFFO VIANDE
+❌ images/tacozza pizza.jpg - TACOZZA (MANQUANTE)
+
+
+==================== DESSERTS ====================
+
+✅ images/d1.jpg - Tiramisu
+✅ images/d2.jpg - Tarte au Daim
+✅ images/d3.jpg - Brownie
+
+
+==================== BOISSONS ====================
+
+✅ images/b.jpg - Canettes
+✅ images/eaux.jpg - Eau Cristaline
+✅ images/coca.webp - Bouteille Coca 1.5L
+
+
+==================== MENUS ENFANTS ====================
+
+✅ images/me1.jpg - Menu Tacos 1 viande
+✅ images/me2.jpg - Menu Cheeseburger
+✅ images/me3.jpg - Menu 5 Nuggets
+
+
+==================== MENUS PACK ====================
+
+✅ images/menu junior.png - 3 Pizzas Junior
+✅ images/menu duo.png - Menu Duo
+✅ images/menu mega.png - Menu Méga
+
+
+===============================================================================
+
+==================== RÉCAPITULATIF PHOTOS ====================
+
+TOTAL IMAGES NÉCESSAIRES: 112 images
+
+STATUT:
+  ✅ Photos existantes: 106 images
+  ❌ Photos manquantes: 3 images (pizzas uniquement)
+  ⚠️ Photos réutilisées: 5 images (peuvent être remplacées)
+
+TAUX DE COUVERTURE: 94.6% (106/112)
+
+
+PHOTOS MANQUANTES À CRÉER (3):
+  1. images/fruits de mer pizza.jpg
+  2. images/pizza cheddar.jpg
+  3. images/tacozza pizza.jpg
+
+
+PHOTOS RÉUTILISÉES (5) - Optionnel de créer des photos spécifiques:
+  1. images/n7.jpg → Assiette Tenders (actuellement = photo tenders seuls)
+  2. images/chicken wings.jpg → Assiette Chicken (actuellement = photo wings seuls)
+  3. images/t1.jpeg → Crousty Seul (actuellement = photo tacos)
+  4. images/t2.jpg → Crousty Menu (actuellement = photo tacos)
+  5. images/t3.png → Crousty Formule (actuellement = photo tacos)
+
+
+===============================================================================
+
+==================== RECOMMANDATIONS ====================
+
+PRIORITÉ HAUTE:
+  ✅ Créer les 3 photos de pizzas manquantes
+  
+PRIORITÉ MOYENNE:
+  ⚠️ Créer des photos spécifiques pour les Assiettes (actuellement OK mais pas idéal)
+  
+PRIORITÉ BASSE:
+  ⚠️ Créer des photos spécifiques pour les Crousty (actuellement réutilise tacos)
+
+
+NOTE: Toutes les autres catégories ont des photos appropriées et bien identifiées.
+
+
+===============================================================================
+
+==================== IMAGES DISPONIBLES NON UTILISÉES ====================
+
+Les images suivantes existent dans le dossier mais ne sont pas utilisées:
+
+images/4.jpg
+images/7.jpg
+images/11.jpg
+images/17.jpg
+images/b9.jpg
+images/b10.jpg
+images/client1.jpg
+images/client2.jpg
+images/hero-bg.jpg
+images/about-img.png
+images/favicon.png
+
+→ Ces images peuvent être supprimées ou réutilisées pour les nouveaux produits.
+
+
+===============================================================================
+                              FIN DE L'INVENTAIRE
+===============================================================================

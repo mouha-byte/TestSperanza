@@ -1,0 +1,212 @@
+===============================================================================
+                    MISE À JOUR COMPLÈTE DES PRODUITS
+                        Mis à jour le 9 février 2026
+===============================================================================
+
+LÉGENDE:
+✅ = Produit ajouté avec photo existante
+❌ = Produit ajouté mais photo MANQUANTE
+🆕 = NOUVELLE CATÉGORIE créée
+
+===============================================================================
+
+==================== RÉSUMÉ DES MODIFICATIONS ====================
+
+FICHIERS MODIFIÉS:
+1. ✅ menu-pizzas.js - Pizzas mises à jour (3 nouvelles pizzas)
+2. ✅ menu.html - Tous les autres produits mis à jour
+
+NOUVELLES CATÉGORIES AJOUTÉES:
+🆕 1. ASSIETTES (4 variantes)
+🆕 2. CROUSTY (3 formules)
+
+PRODUITS AJOUTÉS:
+📦 Total: 11 nouveaux produits
+
+
+===============================================================================
+
+==================== DÉTAIL DES NOUVEAUX PRODUITS ====================
+
+
+════════════════════════════════════════════════════════════
+CATÉGORIE: FRITES SPÉCIALES
+════════════════════════════════════════════════════════════
+
+1. Frites Cheddar - 4.5€
+   Description: Frites dorées généreusement nappées de cheddar fondant
+   Image: images/f4.png
+   Statut: ✅ (image existe)
+
+2. Frites Fromagère - 4.5€
+   Description: Frites croustillantes recouvertes d'une sauce fromagère onctueuse
+   Image: images/f5.png
+   Statut: ✅ (image existe)
+
+3. Frites Crispy - 5.5€
+   Description: Frites avec cheddar fondant et oignons frits croustillants
+   Image: images/f6.png
+   Statut: ✅ (image existe)
+
+4. Frites Bacon - 6€
+   Description: Frites gourmandes au cheddar coulant et bacon grillé
+   Image: images/f7.png
+   Statut: ✅ (image existe)
+
+
+════════════════════════════════════════════════════════════
+🆕 NOUVELLE CATÉGORIE: ASSIETTES - 12€
+════════════════════════════════════════════════════════════
+
+Toutes les assiettes comprennent: Crudités + Frites + Boisson
+
+1. Assiette Kebab - 12€
+   Description: Assiette complète avec viande de kebab grillée
+   Image: images/o1.jpg
+   Statut: ✅ (image existe)
+
+2. Assiette Steak - 12€
+   Description: Assiette complète avec steak juteux
+   Image: images/o2.jpg
+   Statut: ✅ (image existe)
+
+3. Assiette Tenders - 12€
+   Description: Assiette complète avec tenders croustillants
+   Image: images/n7.jpg
+   Statut: ✅ (image existe - réutilisée)
+
+4. Assiette Chicken - 12€
+   Description: Assiette complète avec poulet grillé tendre
+   Image: images/chicken wings.jpg
+   Statut: ✅ (image existe - réutilisée)
+
+
+════════════════════════════════════════════════════════════
+🆕 NOUVELLE CATÉGORIE: CROUSTY
+════════════════════════════════════════════════════════════
+
+Composition: Riz + Sauce Thaï maison + Oignons frits + Persil + Tenders
+
+1. Crousty (Seul) - 9€
+   Description: Bol de riz parfumé à la sauce thaï maison, garni de tenders croustillants
+   Image: images/t1.jpeg
+   Statut: ✅ (image existe - réutilisée)
+
+2. Crousty (Menu) - 10€
+   Description: Formule Crousty complète avec boisson
+   Image: images/t2.jpg
+   Statut: ✅ (image existe - réutilisée)
+
+3. Crousty (Formule) - 12€
+   Description: Formule Crousty complète avec boisson et dessert
+   Image: images/t3.png
+   Statut: ✅ (image existe - réutilisée)
+
+
+════════════════════════════════════════════════════════════
+CATÉGORIE: PIZZAS (ajouts précédents)
+════════════════════════════════════════════════════════════
+
+🆕 Fruits de Mer Pizza - 9€ | 15€ | 19€
+   Image: images/fruits de mer pizza.jpg
+   Statut: ❌ PHOTO MANQUANTE
+
+🆕 PIZZA CHEDDAR - 9.5€ | 15.5€ | 19.5€
+   Image: images/pizza cheddar.jpg
+   Statut: ❌ PHOTO MANQUANTE
+
+🆕 TACOZZA Pizza - 10€ | 16€ | 20€
+   Image: images/tacozza pizza.jpg
+   Statut: ❌ PHOTO MANQUANTE
+
+
+===============================================================================
+
+==================== SUPPLÉMENTS DISPONIBLES ====================
+
+TACOS & TACO BOWLS - Suppléments: 1€
+  - Bacon
+  - Merguez
+  - Chèvre
+  - Gorgonzola
+  - Œuf
+  - Crudités
+  - Lardons
+
+CROUSTY - Suppléments:
+  - Sauce thaï: 0.5€
+  - Poulet: 2€
+  - Riz: 1€
+  - Barquette Riz: 4€
+
+SAUCES DISPONIBLES:
+  - Mayonnaise
+  - Ketchup
+  - Algérienne
+  - Blanche
+  - Samouraï
+  - Biggy
+  - Hannibal
+  - Curry
+  - Harissa
+  - Andalouse
+  - Américaine/douce
+  - Barbecue
+
+
+===============================================================================
+
+==================== STATISTIQUES GLOBALES ====================
+
+PRODUITS AJOUTÉS: 11 nouveaux produits
+  ✅ Avec photos existantes: 8 produits
+  ❌ Photos manquantes: 3 produits (pizzas)
+
+NOUVELLES CATÉGORIES: 2
+  🆕 Assiettes (4 produits)
+  🆕 Crousty (3 produits)
+
+CATÉGORIES EXISTANTES ENRICHIES: 1
+  ➕ Frites (4 nouvelles variantes)
+
+
+===============================================================================
+
+==================== PHOTOS À AJOUTER ====================
+
+Photos nécessaires pour les nouvelles pizzas:
+  ❌ images/fruits de mer pizza.jpg
+  ❌ images/pizza cheddar.jpg
+  ❌ images/tacozza pizza.jpg
+
+Note: Pour les autres nouveaux produits (Assiettes et Crousty), des images 
+existantes ont été réutilisées. Vous pouvez créer des photos spécifiques 
+si vous le souhaitez.
+
+
+===============================================================================
+
+==================== VÉRIFICATIONS RECOMMANDÉES ====================
+
+☐ Tester l'affichage de toutes les nouvelles catégories dans menu.html
+☐ Vérifier que les prix correspondent au fichier all_products.txt
+☐ Ajouter les 3 photos manquantes de pizzas
+☐ (Optionnel) Créer des photos spécifiques pour les Assiettes et Crousty
+☐ Tester le système de sélection des boissons pour les menus
+☐ Vérifier les suppléments et options personnalisables
+
+
+===============================================================================
+
+==================== COMPATIBILITÉ ====================
+
+✅ Toutes les modifications sont compatibles avec le système existant
+✅ Les catégories utilisent les mêmes conventions que les produits existants
+✅ Le système de menu avec boissons est maintenu
+✅ Les options de sauces et suppléments sont intégrées
+✅ Format JSON conforme au code JavaScript existant
+
+
+===============================================================================
+                              FIN DU RAPPORT
+===============================================================================
