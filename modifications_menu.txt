@@ -1,0 +1,338 @@
+===============================================================================
+              RAPPORT DES MODIFICATIONS DU MENU RESTAURANT
+                        Date: 9 Février 2026
+===============================================================================
+
+
+================== RÉSUMÉ GÉNÉRAL ==================
+
+📦 NOUVEAUX PRODUITS AJOUTÉS: 46 items (dont 2 à décommenter)
+💰 MODIFICATIONS DE PRIX: 0 items
+📝 AUTRES MODIFICATIONS: Plusieurs produits nécessitent des corrections
+⚠️  PRODUITS À ACTIVER: 2 items (Haagen-Dazs actuellement commentés)
+
+
+================== 🆕 NOUVEAUX PRODUITS À AJOUTER ==================
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│                        NOUVELLES FRITES                                  │
+└─────────────────────────────────────────────────────────────────────────┘
+
+1. FRITES CHEDDAR - 4.5€
+   └─ Description: Frites nappées de cheddar
+   └─ Catégorie: fries
+   └─ Ingrédients: Frites, Cheddar
+
+2. FRITES FROMAGÈRE - 4.5€
+   └─ Description: Frites nappées de sauce fromagère
+   └─ Catégorie: fries
+   └─ Ingrédients: Frites, Sauce fromagère
+
+3. FRITES CRISPY - 5.5€
+   └─ Description: Frites nappées de cheddar + oignons frits
+   └─ Catégorie: fries
+   └─ Ingrédients: Frites, Cheddar, Oignons frits
+
+4. FRITES BACON - 6€
+   └─ Description: Frites nappées de cheddar + bacon
+   └─ Catégorie: fries
+   └─ Ingrédients: Frites, Cheddar, Bacon
+
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│                         NOUVELLES PIZZAS                                 │
+└─────────────────────────────────────────────────────────────────────────┘
+
+🍕 BASE TOMATE
+
+5. MARGHERITA
+   └─ Prix: Junior 8€ | Senior 12.5€ | Mega 15.5€
+   └─ Ingrédients: Tomate, Mozzarella
+
+6. BAMBINO
+   └─ Prix: Junior 8.5€ | Senior 14.5€ | Mega 18.5€
+   └─ Ingrédients: Mozzarella, Jambon, Œuf
+
+7. CALZONE
+   └─ Ingrédients: Mozzarella, Viande Hachée ou Jambon, Œuf
+
+8. NAPOLITAINE
+   └─ Ingrédients: Mozzarella, Anchois, Câpres, Olives
+
+9. REGINA
+   └─ Ingrédients: Mozzarella, Jambon, Champignons
+
+10. 4 FROMAGES
+    └─ Ingrédients: Mozzarella, Gorgonzola, Chèvre, Brie
+
+11. CAMPION
+    └─ Prix: Junior 9€ | Senior 15€ | Mega 19€
+    └─ Ingrédients: Mozzarella, Viande Hachée, Champignons
+
+12. FRUITS DE MER
+    └─ Ingrédients: Mozzarella, Fruits de Mer, Ail
+
+13. 4 SAISONS
+    └─ Ingrédients: Mozzarella, Jambon, Champignons, Poivrons, Oignons, Olives, Tomate
+
+14. VÉGÉTARIENNE
+    └─ Ingrédients: Mozzarella, Champignons, Poivrons, Oignons, Tomate
+
+15. ORIENTALE
+    └─ Ingrédients: Mozzarella, Merguez, Poivrons, Oignons, Œuf
+
+16. MEXICAINE
+    └─ Ingrédients: Mozzarella, Viande Hachée, Merguez, Oignons, Tomate
+
+17. TEXAS
+    └─ Ingrédients: Mozzarella, Viande Hachée, Chorizo, Oignons
+
+18. NEPTUNE
+    └─ Ingrédients: Mozzarella, Thon, Poivrons, Olives, Œuf
+
+19. KEBAZZA
+    └─ Ingrédients: Mozzarella, Viande de Kebab, Oignons, Sauce Blanche
+
+20. CHICKEN
+    └─ Ingrédients: Mozzarella, Poulet, Pommes de Terre, Champignons, Poivrons, Oignons
+
+21. CARAMELLO
+    └─ Ingrédients: Mozzarella, Saumon, Champignons, Poivrons, Tomates
+
+22. 3 JAMBONS
+    └─ Ingrédients: Mozzarella, Jambon, Lardons, Chorizo
+
+23. SPERANZA
+    └─ Ingrédients: Mozzarella, Viande Hachée, Merguez, Poulet
+
+
+🍕 BASE CRÈME
+
+24. TARTIFLETTE
+    └─ Prix: Junior 9.5€ | Senior 15.5€ | Mega 19.5€
+    └─ Ingrédients: Mozzarella, Lardons, Reblochon, Pommes de Terre, Oignons
+
+25. CHÈVRE MIEL
+    └─ Prix: Junior 9.5€ | Senior 15.5€ | Mega 19.5€
+    └─ Ingrédients: Mozzarella, Chèvre, Miel
+
+26. CHTI
+    └─ Prix: Junior 9.5€ | Senior 15.5€ | Mega 19.5€
+    └─ Ingrédients: Mozzarella, Jambon, Maroilles
+
+27. RACLETTE
+    └─ Prix: Junior 9.5€ | Senior 15.5€ | Mega 19.5€
+    └─ Ingrédients: Mozzarella, Poulet, Raclette, Pommes de Terre, Oignons
+
+28. FERMIÈRE
+    └─ Prix: Junior 9.5€ | Senior 15.5€ | Mega 19.5€
+    └─ Ingrédients: Mozzarella, Viande Hachée, Chèvre, Oignons, Olives
+
+29. CAMPAGNARDE
+    └─ Prix: Junior 9.5€ | Senior 15.5€ | Mega 19.5€
+    └─ Ingrédients: Mozzarella, Poulet, Gorgonzola, Pommes de Terre, Oignons
+
+30. NORVÉGIENNE
+    └─ Prix: Junior 9.5€ | Senior 15.5€ | Mega 19.5€
+    └─ Ingrédients: Mozzarella, Saumon Fumée, Champignons
+
+31. MILANO
+    └─ Prix: Junior 9.5€ | Senior 15.5€ | Mega 19.5€
+    └─ Ingrédients: Mozzarella, Jambon, Pommes de Terre, Oignons
+
+32. PIZZA CHEDDAR
+    └─ Prix: Junior 9.5€ | Senior 15.5€ | Mega 19.5€
+    └─ Ingrédients: Mozzarella, Viande Hachée, Cheddar
+
+
+🍕 BASE SPÉCIALE
+
+33. ROULETTE AL TARTUFO
+    └─ Prix: Junior 10€ | Senior 16€ | Mega 20€
+    └─ Ingrédients: Mozzarella, Crème Truffe, Poulet, Pommes de Terre, Champignons, Oignons
+
+34. AL TARTUFO VIANDE
+    └─ Prix: Junior 10€ | Senior 16€ | Mega 20€
+    └─ Ingrédients: Mozzarella, Crème Truffe, Viande Hachée, Champignons, Oignons
+
+35. TACOZZA
+    └─ Prix: Junior 10€ | Senior 16€ | Mega 20€
+    └─ Ingrédients: Mozzarella, Cordon Bleu, Tenders, Sauce Fromagère, Frites
+
+36. BARBECUE
+    └─ Prix: Junior 10€ | Senior 16€ | Mega 20€
+    └─ Ingrédients: Mozzarella, Merguez, Poulet, Sauce Barbecue
+
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│                        NOUVEAUX MENUS PIZZA                              │
+└─────────────────────────────────────────────────────────────────────────┘
+
+37. MENU JUNIOR - 25€
+    └─ Contenu: 3 Pizzas Junior au Choix + 1 Maxi Boisson (1.5L)
+
+38. MENU DUO - 30€
+    └─ Contenu: 2 Pizzas Senior au Choix + 2 Desserts + 1 Maxi Boisson (1.5L)
+
+39. MENU MÉGA - 33€
+    └─ Contenu: 2 Pizzas Maxi au Choix + 1 Maxi Boisson (1.5L)
+
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│                       NOUVEAUX PLATS CROUSTY                             │
+└─────────────────────────────────────────────────────────────────────────┘
+
+40. NOS CROUSTY
+    └─ Composition: Riz, sauce Thaï maison, oignons frits, persil, Tenders
+    └─ Prix: Seul 9€ | Menu 10€ | Formule 12€
+    └─ Catégorie: crousty
+
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│                       NOUVELLES ASSIETTES                                │
+└─────────────────────────────────────────────────────────────────────────┘
+
+41. ASSIETTE KEBAB - 12€
+    └─ Contenu: Kebab + Crudités + Frites + Boisson
+
+42. ASSIETTE STEAK - 12€
+    └─ Contenu: Steak + Crudités + Frites + Boisson
+
+43. ASSIETTE TENDER - 12€
+    └─ Contenu: Tenders + Crudités + Frites + Boisson
+
+44. ASSIETTE CHICKEN - 12€
+    └─ Contenu: Poulet + Crudités + Frites + Boisson
+
+
+================== 💰 MODIFICATIONS DE PRIX ==================
+
+Aucune modification de prix détectée pour les produits existants.
+Les prix actuels dans menu.html correspondent aux prix du nouveau menu.
+
+
+================== 📝 CORRECTIONS NÉCESSAIRES ==================
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│                  CORRECTIONS DANS LES PANINIS                            │
+└─────────────────────────────────────────────────────────────────────────┘
+
+⚠️ Panini "Jambon" - Ligne 1637
+   └─ ERREUR: Ingrédients listés comme "Thon" au lieu de "Jambon"
+   └─ CORRECTION: Changer ["Pain panini", "Thon", "Mozzarella", "Tomate", "Salade"]
+               en ["Pain panini", "Jambon", "Mozzarella", "Tomate", "Salade"]
+
+⚠️ Panini "Saumon" - Ligne 1645
+   └─ ERREUR: Ingrédients listés comme "Viande hachée" au lieu de "Saumon"
+   └─ CORRECTION: Changer ["Pain panini", "Viande hachée", "Mozzarella", "Tomate", "Salade"]
+               en ["Pain panini", "Saumon", "Mozzarella", "Tomate", "Salade"]
+
+⚠️ Panini "Saumon (Menu)" - Ligne 1646
+   └─ ERREUR: Ingrédients listés comme "Thon" au lieu de "Saumon"
+   └─ CORRECTION: Changer ["Pain panini", "Thon", "Mozzarella", "Tomate", "Salade", "Boisson"]
+               en ["Pain panini", "Saumon", "Mozzarella", "Tomate", "Salade", "Boisson"]
+
+⚠️ Panini "4 Fromage" - Ligne 1647
+   └─ ERREUR 1: Description incorrecte (copié du menu)
+   └─ ERREUR 2: Ingrédients listés comme "Poulet" au lieu de "4 Fromages"
+   └─ ERREUR 3: "hasDrink: true" alors que c'est la version SEUL
+   └─ CORRECTION: Changer description, ingrédients et hasDrink
+
+⚠️ Panini "4 Fromage (Menu)" - Ligne 1648
+   └─ ERREUR: Ingrédients listés comme "Viande hachée" au lieu de "4 Fromages"
+   └─ CORRECTION: Changer ["Pain panini", "Viande hachée", "Mozzarella", "Tomate", "Salade", "Boisson"]
+               en ["Pain panini", "4 Fromages", "Mozzarella", "Tomate", "Salade", "Boisson"]
+
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│                 CORRECTIONS DANS LES CHICKEN WINGS                       │
+└─────────────────────────────────────────────────────────────────────────┘
+
+⚠️ "6 Chicken Wings" - Ligne 1574
+   └─ ERREUR: Description copiée des nuggets
+   └─ ERREUR: Ingrédients listés comme "Nuggets" au lieu de "Chicken Wings"
+   └─ CORRECTION: Changer description et ingrédients
+
+⚠️ "Menu 6 Chicken Wings" - Ligne 1575
+   └─ ERREUR: Description copiée des nuggets
+   └─ ERREUR: Ingrédients listés comme "Nuggets" au lieu de "Chicken Wings"
+   └─ CORRECTION: Changer description et ingrédients
+
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│                    PRODUITS À ACTIVER (DÉCOMMENTER)                      │
+└─────────────────────────────────────────────────────────────────────────┘
+
+⚠️ Haagen-Dazs 100ml - ACTUELLEMENT COMMENTÉ
+   └─ Prix: 4€
+   └─ Description: Glace premium en petit format pour un plaisir instantané
+   └─ Catégorie: dessert
+   └─ ACTION: Décommenter les lignes dans le code
+
+⚠️ Haagen-Dazs 500ml - ACTUELLEMENT COMMENTÉ
+   └─ Prix: 8€
+   └─ Description: Grand format de glace premium pour partager (ou pas !)
+   └─ Catégorie: dessert
+   └─ ACTION: Décommenter les lignes dans le code
+
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│              VÉRIFICATIONS - PRODUITS DÉJÀ CORRECTS                      │
+└─────────────────────────────────────────────────────────────────────────┘
+
+✅ DESSERTS (Prix confirmés corrects):
+   - Tiramisu: 3€ ✓
+   - Tarte au Daim: 3€ ✓
+   - Brownie: 2.5€ ✓
+
+✅ BOISSONS (Prix confirmés corrects):
+   - Canette 33cl: 1.5€ ✓
+   - Bouteille Coca 1.5L: 3.5€ ✓
+   - Eau Cristaline 50cl: 1€ ✓
+
+✅ MENU ENFANT (Prix et contenu confirmés corrects):
+   - Tacos 1 viande: 7€ ✓
+   - Cheeseburger: 7€ ✓
+   - 5 nuggets: 7€ ✓
+   - Tous incluent: Frites + Capri-Sun + Compote ✓
+
+
+================== 📊 STATISTIQUES ==================
+
+Total produits dans menu.html actuel: ~150 items
+Nouveaux produits à ajouter: 44 items
+Produits à activer (décommenter): 2 items
+Corrections nécessaires: 9 items
+Modifications de prix: 0 items
+Produits vérifiés corrects: 9 items
+
+Catégories affectées:
+  ✓ Frites: +4 nouveaux produits
+  ✓ Pizzas: +36 nouvelles pizzas (Base Tomate, Crème, Spéciale)
+  ✓ Menus Pizza: +3 nouveaux menus
+  ✓ Crousty: +1 nouvelle catégorie
+  ✓ Assiettes: +4 nouvelles assiettes
+  ✓ Desserts: 2 produits à activer (Haagen-Dazs)
+  ✓ Corrections: 9 produits existants
+
+
+================== 🎯 ACTIONS RECOMMANDÉES ==================
+
+1. ✅ PRIORITÉ HAUTE - Corriger les erreurs dans les paninis et chicken wings
+2. ✅ PRIORITÉ HAUTE - Ajouter toutes les pizzas manquantes (36 variétés)
+3. ✅ PRIORITÉ HAUTE - Activer les Haagen-Dazs (décommenter les lignes)
+4. ✅ PRIORITÉ MOYENNE - Ajouter les nouvelles frites spéciales (4 types)
+5. ✅ PRIORITÉ MOYENNE - Ajouter les menus pizza (3 formules)
+6. ✅ PRIORITÉ BASSE - Ajouter les assiettes et crousty
+7. ✅ Vérifier les images correspondantes pour tous les nouveaux produits
+8. ✅ Tester l'affichage du menu après modifications
+
+
+===============================================================================
+                              FIN DU RAPPORT
+===============================================================================
+
+Note: Ce rapport liste toutes les modifications nécessaires pour mettre à jour
+le menu en ligne avec les images fournies. Les pizzas représentent la majorité
+des ajouts nécessaires. Les Haagen-Dazs sont actuellement dans le code mais
+commentés et doivent être activés.
